@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dirección, Gestión y Ejecución de Obra — Resumen Completo</title>
+<style>
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #fff6fa;
+  color: #333;
+  line-height: 1.4;
+  margin: 0;
+}
+.container {
+  display: flex;
+  height: 100vh;
+}
+.sidebar {
+  width: 260px;
+  background-color: #ffe3ee;
+  padding: 20px;
+  box-shadow: 2px 0 8px rgba(0,0,0,0.1);
+  overflow-y: auto;
+}
+.sidebar h2 {
+  color: #d63384;
+  font-size: 20px;
+  margin-bottom: 15px;
+}
+.sidebar a {
+  display: block;
+  padding: 10px 0;
+  color: #555;
+  text-decoration: none;
+  border-bottom: 1px solid #f6cadd;
+}
+.sidebar a:hover {
+  color: #d63384;
+  font-weight: bold;
+}
+.content {
+  flex: 1;
+  padding: 40px;
+  overflow-y: auto;
+}
+section {
+  display: none;
+}
+section.active {
+  display: block;
+}
+h1, h2, h3 {
+  color: #d63384;
+}
+button {
+  background-color: #d63384;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 10px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+button:hover {
+  background-color: #b52b70;
+}
+.definition {
+  background: #fff0f7;
+  padding: 10px;
+  border-radius: 10px;
+  margin: 5px 0;
+  border-left: 4px solid #d63384;
+}
+.correct {
+  background-color: #c8f7c5;
+}
+.incorrect {
+  background-color: #f7c5c5;
+}
+</style>
+</head>
+<body>
+<div class="container">
+  <nav class="sidebar">
+    <h2>📚 Menú</h2>
+    <a href="#" onclick="showSection('resumen')">📘 Resumen</a>
+    <a href="#" onclick="showSection('definiciones')">📗 Definiciones</a>
+    <a href="#" onclick="showSection('metaforas')">💡 Metáforas</a>
+    <a href="#" onclick="showSection('multiple')">🧠 Multiple Choice</a>
+    <a href="#" onclick="showSection('descriptivas')">✍️ Descriptivas</a>
+  </nav>
+
+  <main class="content">
+    <section id="resumen" class="active">
+      <h1>📘 Dirección, Gestión y Ejecución de Obra</h1>
+
+      <h2>Introducción general</h2>
+      <p>Un proyecto es un esfuerzo temporal que busca producir un producto, servicio o resultado único, con un principio y un fin definidos. Sigue un ciclo de vida con fases de inicio, planificación, ejecución, control y cierre. Estos procesos implican preparar, planear, dirigir y controlar recursos para cumplir objetivos y optimizar el uso de los mismos.</p>
+
+      <h3>Ciclo de la obra</h3>
+      <ul>
+        <li><strong>Inicio:</strong> Definición de objetivos, recursos y plan preliminar.</li>
+        <li><strong>Planificación:</strong> Organización del proyecto, definición de actividades y recursos.</li>
+        <li><strong>Ejecución:</strong> Implementación y ajustes según imprevistos.</li>
+        <li><strong>Control:</strong> Seguimiento y comparación con lo planificado.</li>
+        <li><strong>Cierre:</strong> Entrega final y evaluación de resultados.</li>
+      </ul>
+
+      <h3>Concepto general</h3>
+      <p>Gestionar una obra implica organizar y coordinar el proyecto mediante el manejo eficiente de los recursos humanos, materiales y financieros, buscando evitar desvíos a través de la planificación y el análisis de riesgos.</p>
+
+      <h2>Fases generales de la gestión</h2>
+      <ul>
+        <li>Gestión preliminar</li>
+        <li>Gestión del proyecto</li>
+        <li>Gestión de la ejecución</li>
+        <li>Gestión de la puesta en funcionamiento</li>
+      </ul>
+
+      <h2>Unidad I: Inicio – Gestión preliminar</h2>
+      <h3>Conceptos principales</h3>
+      <p>Incluye las primeras conversaciones entre arquitecto y comitente, el desarrollo del anteproyecto, la estimación de costos y la verificación de factibilidad técnica y económica.</p>
+
+      <h3>Primeras conversaciones</h3>
+      <p>En esta etapa inicial, el arquitecto y el comitente definen el objeto de la obra, el programa de necesidades, los condicionantes y las características del terreno. El arquitecto asesora para ajustar el programa según prioridades y recursos.</p>
+
+      <h3>Croquis preliminares</h3>
+      <p>Son las primeras representaciones gráficas del programa acordado: esquemas, diagramas, plantas, cortes o volúmenes. Una vez aprobados, se firma la encomienda profesional.</p>
+
+      <h3>Anteproyecto</h3>
+      <p>Conjunto de planos, cortes, elevaciones y memoria descriptiva con presupuesto estimativo. Confirma factibilidad técnica y económica, cumplimiento normativo y diseño formal.</p>
+
+      <h4>Elementos del anteproyecto</h4>
+      <ul>
+        <li>Plano de conjunto o implantación</li>
+        <li>Planos generales (1:100)</li>
+        <li>Memoria descriptiva</li>
+        <li>Cómputo de superficies y presupuesto global</li>
+        <li>Estimación de plazos</li>
+        <li>Render o perspectiva</li>
+      </ul>
+
+      <h3>Estimación de costos</h3>
+      <p>Se realiza en etapas: aproximación inicial, presupuesto ajustado, determinación final y costo real. Puede ser global o por rubros, con análisis de precios. Se usan referencias como Cifras Online o Revista ARQ.</p>
+
+      <h3>Programación de obra</h3>
+      <p>Organiza cronológicamente las tareas para cumplir los objetivos en tiempo y forma. Usa herramientas como diagramas de Gantt y define planes maestros de tareas.</p>
+
+      <h3>Negociación y financiamiento</h3>
+      <p>Proceso para gestionar recursos financieros, asegurando la viabilidad económica del proyecto. Puede provenir de recursos propios o externos, con distintas garantías (hipotecaria, fiduciaria o mixta).</p>
+
+      <h3>Estudio de viabilidad</h3>
+      <p>Evalúa si una idea puede concretarse con éxito. Permite identificar riesgos y determinar la viabilidad técnica y económica antes de invertir.</p>
+
+      <h3>Estudio de prefactibilidad</h3>
+      <p>Analiza en profundidad la viabilidad técnica, económica, legal, ambiental y social, usando información primaria y secundaria para reducir la incertidumbre.</p>
+
+      <h3>Análisis de riesgos</h3>
+      <p>Identifica los riesgos de la obra: técnicos, económicos, políticos, ambientales. Permite anticiparse y mitigar impactos.</p>
+
+      <h3>Factores críticos de éxito</h3>
+      <p>Aspectos esenciales que garantizan el logro de los objetivos: equilibrio entre tiempo, costo y alcance. Se dividen en factores de proyecto, contratación, humanos, de gestión y externos.</p>
+
+      <h3>Licencias y permisos</h3>
+      <p>Incluyen aviso y permiso de obra, matriculación profesional en CPAU o CAPBA, y autorizaciones específicas según el tipo y ubicación del proyecto.</p>
+
+      <h3>Permisos municipales</h3>
+      <p>Ejemplo: en Moreno, Bs. As., se requiere carpeta de obra completa, tasas, contratos visados y documentación catastral presentada por profesional matriculado.</p>
+
+      <h3>Organización estratégica de la intervención</h3>
+      <p>Define metas, recursos y planes de acción coherentes. Durante la obra, la estrategia debe ajustarse mediante seguimiento y control continuo.</p>
+
+      <h3>El Proyecto</h3>
+      <p>Conjunto de elementos gráficos y escritos que definen la obra y permiten su ejecución, aprobación y licitación. Incluye planos, pliegos, memoria descriptiva, cómputo y presupuesto.</p>
+      <h2>Conformación del equipo de proyecto</h2>
+      <p>El Director de Proyecto organiza y coordina los equipos según la complejidad de la obra.</p>
+
+      <h3>Roles principales</h3>
+      <ul>
+        <li><strong>Director de Proyecto:</strong> designado por el comitente; responsable general de la coordinación y cumplimiento técnico.</li>
+        <li><strong>Jefe de Proyecto:</strong> coordina técnicos y especialistas.</li>
+        <li><strong>Integrantes del equipo:</strong> profesionales que ejecutan tareas bajo dirección.</li>
+      </ul>
+
+      <h3>Especialistas externos</h3>
+      <p>Asesoran al equipo en estructuras, instalaciones, acústica, paisajismo, seguridad e higiene, etc. En obras grandes, la coordinación interdisciplinaria es esencial.</p>
+
+      <h3>Tipos de especialistas</h3>
+      <ul>
+        <li>Asesor: opinión técnica.</li>
+        <li>Consultor: servicio técnico o científico.</li>
+        <li>Estudio: informe técnico.</li>
+        <li>Asesoramiento o consulta: asistencia temporal.</li>
+      </ul>
+
+      <h3>Matriz RACI</h3>
+      <p>Define responsabilidades: Responsable (R), Aprobador (A), Consultado (C) e Informado (I). Clarifica roles, evita confusiones y mejora la productividad del equipo.</p>
+
+      <h3>Otros roles del arquitecto</h3>
+      <ul>
+        <li><strong>Gerencia de proyecto:</strong> coordina todo el proceso desde la programación hasta la entrega.</li>
+        <li><strong>Supervisión:</strong> verifica cumplimiento técnico y contractual.</li>
+        <li><strong>Auditoría:</strong> controla calidad y ajuste del proyecto terminado.</li>
+      </ul>
+
+      <h3>Formulación del proyecto</h3>
+      <p>Proceso que organiza información y pasos metodológicos para alcanzar objetivos.</p>
+      <ol>
+        <li>Identificación del objetivo</li>
+        <li>Descripción del proyecto</li>
+        <li>Identificación de actividades</li>
+        <li>Planificación del cronograma</li>
+        <li>Asignación de recursos</li>
+        <li>Elaboración del presupuesto</li>
+        <li>Seguimiento y control</li>
+      </ol>
+
+      <h3>Documentación de obra</h3>
+      <p>Conjunto de planos, memorias, cómputos y pliegos que definen técnica y administrativamente la obra. Debe ser clara, completa y coherente.</p>
+
+      <h4>Tipos de documentación</h4>
+      <ul>
+        <li>Gráfica: planos de arquitectura, estructura e instalaciones.</li>
+        <li>Escrita: memorias, pliegos, presupuestos.</li>
+        <li>Administrativa: contratos, cronogramas y certificaciones.</li>
+      </ul>
+
+      <h3>Especificaciones técnicas</h3>
+      <p>Detallan materiales, calidades y procedimientos constructivos. Pueden ser generales o particulares. Evitan conflictos y ambigüedades en la ejecución.</p>
+
+      <h4>Estructura sugerida del pliego técnico</h4>
+      <ul>
+        <li>Generalidades y normas aplicables</li>
+        <li>Obligaciones del contratista</li>
+        <li>Descripción por rubros: movimiento de suelo, estructura, instalaciones, terminaciones</li>
+        <li>Tolerancias, ensayos, seguridad e higiene</li>
+      </ul>
+
+      <h3>Cómputo métrico</h3>
+      <p>Determina cuantitativamente los elementos de la obra: materiales, mano de obra y recursos. Permite presupuestar y certificar avances.</p>
+
+      <h4>Tipos de cómputo</h4>
+      <ul>
+        <li>Global o estimativo (por m² construidos)</li>
+        <li>Por rubros</li>
+        <li>Detallado (ítem por ítem)</li>
+      </ul>
+
+      <h3>Presupuesto y análisis de precios</h3>
+      <p>Es la valuación económica del cómputo. Indica el costo total de la obra e incluye costos directos, indirectos y utilidad.</p>
+
+      <h4>Costos directos:</h4>
+      <ul>
+        <li>Materiales</li>
+        <li>Mano de obra</li>
+        <li>Equipos y herramientas</li>
+      </ul>
+
+      <h4>Costos indirectos:</h4>
+      <ul>
+        <li>Administración</li>
+        <li>Seguros</li>
+        <li>Honorarios</li>
+        <li>Imprevistos</li>
+      </ul>
+
+      <p><strong>Fórmula general del precio unitario:</strong> PU = (Materiales + Mano de obra + Equipos + Gastos + Utilidad) / Unidad</p>
+
+      <h3>Programación de obra</h3>
+      <p>Ordena las tareas cronológicamente para controlar recursos y plazos.</p>
+      <ul>
+        <li>Programación lineal</li>
+        <li>Diagrama de Gantt</li>
+        <li>Red de actividades PERT/CPM</li>
+      </ul>
+
+      <h3>Diagrama de Gantt</h3>
+      <p>Herramienta visual que muestra duración, inicio y fin de tareas. Facilita control y seguimiento de avances.</p>
+
+      <h3>Red PERT / CPM</h3>
+      <p>Representa relaciones y dependencias entre actividades. Identifica el camino crítico, es decir, las tareas que determinan la duración mínima del proyecto.</p>
+
+      <h3>Seguimiento y evaluación</h3>
+      <p>Permite detectar desvíos y tomar decisiones correctivas. Usa indicadores de tiempo, costo, calidad y seguridad.</p>
+
+      <h2>Ejecución de la obra</h2>
+      <p>Fase operativa donde se concreta la construcción. Involucra recursos humanos, técnicos y financieros.</p>
+
+      <h3>Objetivos</h3>
+      <ul>
+        <li>Cumplir el proyecto aprobado</li>
+        <li>Respetar plazos, costos y calidad</li>
+        <li>Garantizar seguridad laboral</li>
+      </ul>
+
+      <h3>Dirección de obra</h3>
+      <p>Conjunto de actos técnicos y administrativos para controlar la ejecución según el proyecto aprobado.</p>
+
+      <h4>Funciones principales</h4>
+      <ul>
+        <li>Verificar interpretación del proyecto</li>
+        <li>Controlar calidad de materiales</li>
+        <li>Registrar avances y emitir certificados</li>
+        <li>Resolver imprevistos</li>
+      </ul>
+
+      <h3>Director de obra</h3>
+      <p>Representa al comitente, coordina contratistas y subcontratistas, asume responsabilidad técnica y moral. No debe confundirse con el representante técnico del contratista.</p>
+
+      <h3>Documentos obligatorios</h3>
+      <ul>
+        <li>Libro de obra</li>
+        <li>Partes diarios</li>
+        <li>Certificados de avance</li>
+        <li>Actas de visita o inspección</li>
+        <li>Planillas de medición</li>
+      </ul>
+
+      <h3>Libro de obra</h3>
+      <p>Registro legal de decisiones y comunicaciones técnicas. Debe ser claro, fechado y firmado. Es prueba documental ante conflictos.</p>
+
+      <h3>Seguridad e higiene</h3>
+      <p>Regida por Ley 19.587/72 y Decreto 911/96. Busca prevenir accidentes, capacitar al personal y asegurar condiciones seguras de trabajo.</p>
+
+      <h4>Elementos de protección personal (EPP)</h4>
+      <p>Deben ser adecuados, certificados y usados obligatoriamente por los trabajadores. Reducen más del 70% de los accidentes típicos de obra.</p>
+
+      <h4>Señalización y medidas preventivas</h4>
+      <ul>
+        <li>Zonas de peligro y rutas de evacuación</li>
+        <li>Protección de aberturas y vacíos</li>
+        <li>Orden y limpieza general</li>
+      </ul>
+
+      <h3>Instalaciones provisorias</h3>
+      <p>Infraestructuras temporales: oficinas, baños, depósitos, conexiones provisorias y cartelería. Deben cumplir normas de seguridad y funcionalidad.</p>
+
+      <h3>Control de calidad</h3>
+      <p>Conjunto de verificaciones para asegurar el cumplimiento de especificaciones. Incluye recepción de materiales, control de procesos y control final.</p>
+
+      <h4>Documentación asociada</h4>
+      <ul>
+        <li>Certificados de calidad</li>
+        <li>Ensayos de laboratorio</li>
+        <li>Actas y fichas de control</li>
+      </ul>
+
+      <h3>Certificación de obra</h3>
+      <p>Reconoce oficialmente el avance físico y económico. Base para pagos al contratista. Puede ser parcial, final o por ajuste de precios.</p>
+
+      <h2>Contratos de obra</h2>
+      <ul>
+        <li><strong>Suma alzada:</strong> precio fijo; riesgo del contratista.</li>
+        <li><strong>Ajuste alzado y precios unitarios:</strong> riesgo compartido.</li>
+        <li><strong>Administración:</strong> se paga costo real más honorario.</li>
+      </ul>
+
+      <h3>Requisitos legales</h3>
+      <ul>
+        <li>Objeto y alcance definidos</li>
+        <li>Plazo y forma de pago</li>
+        <li>Garantías y penalizaciones</li>
+        <li>Planos, cronogramas y presupuestos anexos</li>
+      </ul>
+
+      <h3>Recepción de obra</h3>
+      <ul>
+        <li><strong>Provisoria:</strong> obra terminada pero bajo observación.</li>
+        <li><strong>Definitiva:</strong> tras período de garantía (6–12 meses).</li>
+      </ul>
+
+      <h3>Documentación final</h3>
+      <ul>
+        <li>Planos conforme a obra</li>
+        <li>Certificados de instalaciones</li>
+        <li>Actas de recepción</li>
+        <li>Manual de mantenimiento</li>
+      </ul>
+
+      <h2>Cierre administrativo y mantenimiento</h2>
+      <p>Incluye liquidación económica, entrega de documentación y evaluación final. Se registran lecciones aprendidas y se elaboran informes.</p>
+
+      <h3>Mantenimiento</h3>
+      <ul>
+        <li><strong>Preventivo:</strong> revisiones programadas.</li>
+        <li><strong>Correctivo:</strong> reparaciones.</li>
+        <li><strong>Predictivo:</strong> mediciones y sensores.</li>
+      </ul>
+
+      <h3>Post-ocupación</h3>
+      <p>Etapa posterior a la entrega. Evalúa el comportamiento real del edificio y la satisfacción de los usuarios, para mejorar futuros proyectos.</p>
+
+      <h2>Ética y ejercicio profesional</h2>
+      <h3>Responsabilidades</h3>
+      <ul>
+        <li><strong>Técnica:</strong> cumplimiento de normas y calidad.</li>
+        <li><strong>Civil:</strong> reparación de daños.</li>
+        <li><strong>Penal:</strong> sanciones por negligencia.</li>
+        <li><strong>Administrativa:</strong> infracciones ante organismos.</li>
+        <li><strong>Ética:</strong> conducta moral y profesional.</li>
+      </ul>
+
+      <p>La responsabilidad estructural dura 10 años; la de acabados, 3 años.</p>
+
+      <h3>Seguros y garantías</h3>
+      <ul>
+        <li>Responsabilidad civil</li>
+        <li>Accidentes personales</li>
+        <li>Daños materiales</li>
+        <li>Cumplimiento contractual</li>
+      </ul>
+
+      <h3>Principios éticos</h3>
+      <p>Actuar con honestidad, independencia y responsabilidad. Evitar conflictos de interés y mantener secreto profesional.</p>
+
+      <h3>Honorarios profesionales</h3>
+      <p>Se fijan según tipo de tarea, escala y complejidad. Modalidades: porcentaje sobre costo total, tiempo trabajado o superficie.</p>
+
+      <h3>Ejercicio y competencia</h3>
+      <p>El arquitecto puede proyectar, dirigir, ejecutar, administrar, tasar y peritar. La competencia profesional está definida por el Decreto 6964/65.</p>
+
+      <h3>Trabajo interdisciplinario</h3>
+      <p>Involucra ingenieros, técnicos, urbanistas y otros especialistas. Requiere comunicación clara, roles definidos y respeto mutuo.</p>
+
+      <h2>Conclusiones finales</h2>
+      <p>La dirección, gestión y ejecución de obra son procesos integrales que combinan planificación, organización, control y ética profesional. El arquitecto lidera con técnica y responsabilidad, garantizando calidad, seguridad y eficiencia.</p>
+    </section>
+
+    <section id="multiple">
+      <h1>🧠 Evaluación Multiple Choice</h1>
+      <p>Seleccioná la respuesta correcta en cada pregunta. Cada bloque tiene su propio botón de corrección.</p>
+
+      <h2>🩷 Nivel Fácil</h2>
+      <div id="quiz-facil"></div>
+      <button onclick="checkQuiz('facil')">Corregir</button>
+      <button onclick="resetQuiz('facil')">Reintentar</button>
+      <p id="result-facil" class="result"></p>
+
+      <h2>💗 Nivel Medio</h2>
+      <div id="quiz-medio"></div>
+      <button onclick="checkQuiz('medio')">Corregir</button>
+      <button onclick="resetQuiz('medio')">Reintentar</button>
+      <p id="result-medio" class="result"></p>
+
+      <h2>💖 Nivel Difícil</h2>
+      <div id="quiz-dificil"></div>
+      <button onclick="checkQuiz('dificil')">Corregir</button>
+      <button onclick="resetQuiz('dificil')">Reintentar</button>
+      <p id="result-dificil" class="result"></p>
+    </section>
+
+    <section id="descriptivas">
+      <h1>✍️ Preguntas Descriptivas</h1>
+      <p>Respondé con tus palabras. Si la respuesta contiene las palabras clave del resumen, se marcará como correcta.</p>
+      <div id="desc-questions"></div>
+      <button onclick="checkDescriptivas()">Corregir Respuestas</button>
+      <p id="desc-result"></p>
+    </section>
+  </main>
+</div>
+
+<script>
+function showSection(id) {
+  document.querySelectorAll('section').forEach(s => s.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+  window.scrollTo(0,0);
+}
+
+/* =============================
+   🔹 PREGUNTAS MULTIPLE CHOICE
+   ============================= */
+const preguntas = {
+  facil: [
+    {q:"¿Qué es un proyecto?", a:["Un proceso temporal con objetivos definidos","Un documento administrativo","Un contrato"], c:0},
+    {q:"¿Cuántas fases tiene el ciclo de la obra?", a:["3","5","6"], c:1},
+    {q:"¿Qué se realiza durante la fase de ejecución?", a:["Control de resultados","Implementación del plan","Revisión de planos"], c:1},
+    {q:"¿Qué documento describe materiales y métodos?", a:["Memoria descriptiva","Presupuesto","Cómputo métrico"], c:0},
+    {q:"¿Qué herramienta representa tareas en barras de tiempo?", a:["Diagrama de Gantt","Plano de obra","Planilla de costos"], c:0},
+    {q:"¿Qué tipo de mantenimiento previene fallas?", a:["Correctivo","Preventivo","Predictivo"], c:1},
+    {q:"¿Qué ley regula la higiene y seguridad laboral?", a:["Ley 19.587","Ley 11.723","Ley 9.760"], c:0},
+    {q:"¿Quién representa al comitente en la obra?", a:["Director de obra","Representante técnico","Contratista"], c:0},
+    {q:"¿Qué documento es obligatorio y tiene valor legal?", a:["Libro de obra","Cronograma","Presupuesto"], c:0},
+    {q:"¿Qué etapa culmina con la entrega del producto final?", a:["Ejecución","Cierre","Control"], c:1}
+  ],
+
+  medio: [
+    {q:"¿Qué documento confirma la factibilidad técnica y económica?", a:["Anteproyecto","Proyecto ejecutivo","Certificación"], c:0},
+    {q:"¿Qué fase incluye el estudio de prefactibilidad?", a:["Gestión preliminar","Planificación","Cierre"], c:0},
+    {q:"¿Qué tipo de contrato paga el costo real más honorarios?", a:["Por administración","Suma alzada","Ajuste alzado"], c:0},
+    {q:"¿Qué documento autoriza la ejecución de la obra?", a:["Permiso de obra","Plan de tareas","Acta de recepción"], c:0},
+    {q:"¿Qué estudio determina si un proyecto es viable antes de invertir?", a:["Estudio de viabilidad","Estudio técnico","Certificación de obra"], c:0},
+    {q:"¿Qué se evalúa en el análisis de riesgos?", a:["Factores críticos","Capacidad técnica","Diseño arquitectónico"], c:0},
+    {q:"¿Qué documento garantiza la calidad técnica y normativa?", a:["Auditoría de proyecto","Memoria descriptiva","Plan de mantenimiento"], c:0},
+    {q:"¿Qué contrato tiene precio fijo y riesgo del contratista?", a:["Suma alzada","Administración","Unidad de medida"], c:0},
+    {q:"¿Qué profesional revisa la gestión del Director de Proyecto?", a:["Supervisor de proyecto","Contratista","Gerente de construcción"], c:0},
+    {q:"¿Qué tipo de costo incluye administración y seguros?", a:["Indirecto","Directo","Variable"], c:0}
+  ],
+
+  dificil: [
+    {q:"¿Qué determina el camino crítico?", a:["Duración mínima total del proyecto","Costo total de materiales","Flujo financiero"], c:0},
+    {q:"¿Qué diferencia hay entre Director de Obra y Representante Técnico?", a:["El DO representa al comitente, el RT al contratista","Ambos son el mismo rol","El RT dirige la obra"], c:0},
+    {q:"¿Qué documento registra las instrucciones técnicas?", a:["Libro de obra","Contrato","Memoria"], c:0},
+    {q:"¿Cuál es la responsabilidad del arquitecto que perdura 10 años?", a:["Responsabilidad estructural","Responsabilidad civil","Responsabilidad penal"], c:0},
+    {q:"¿Qué tipo de financiamiento está respaldado por bienes inmuebles?", a:["Hipotecario","Fiduciario","Mixto"], c:0},
+    {q:"¿Qué herramienta define roles y responsabilidades?", a:["Matriz RACI","Planilla de cómputo","Pliego técnico"], c:0},
+    {q:"¿Qué documento forma parte del cierre administrativo?", a:["Certificado final de obra","Plano de anteproyecto","Permiso de demolición"], c:0},
+    {q:"¿Qué riesgo se relaciona con inflación o tipo de cambio?", a:["Económico","Ambiental","Técnico"], c:0},
+    {q:"¿Qué método usa tiempos probabilísticos?", a:["PERT","CPM","Gantt"], c:0},
+    {q:"¿Qué documento resume materiales, métodos y normas IRAM?", a:["Pliego técnico","Presupuesto","Certificación"], c:0}
+  ]
+};
+
+// Construir quizzes
+function buildQuiz(nivel) {
+  const div = document.getElementById(`quiz-${nivel}`);
+  div.innerHTML = '';
+  preguntas[nivel].forEach((x,i)=>{
+    const html = `<div class='question'>
+      <p><strong>${i+1}.</strong> ${x.q}</p>` +
+      x.a.map((ans,idx)=>`<label><input type='radio' name='${nivel}${i}' value='${idx}'> ${ans}</label><br>`).join('') +
+      `<p id="${nivel}-ans-${i}" class="result"></p></div>`;
+    div.innerHTML += html;
+  });
+}
+
+// Corregir quizzes
+function checkQuiz(nivel){
+  let score = 0;
+  preguntas[nivel].forEach((x,i)=>{
+    const sel = document.querySelector(`input[name='${nivel}${i}']:checked`);
+    const feedback = document.getElementById(`${nivel}-ans-${i}`);
+    if(sel){
+      if(parseInt(sel.value)===x.c){
+        feedback.textContent = "✅ Correcto";
+        feedback.style.color = "green";
+        score++;
+      } else {
+        feedback.innerHTML = `❌ Incorrecto. Respuesta correcta: <strong>${x.a[x.c]}</strong>`;
+        feedback.style.color = "red";
+      }
+    } else {
+      feedback.textContent = "❌ No respondida";
+      feedback.style.color = "gray";
+    }
+  });
+  document.getElementById(`result-${nivel}`).textContent = `Puntaje: ${score}/${preguntas[nivel].length}`;
+}
+
+function resetQuiz(nivel){
+  document.querySelectorAll(`input[name^='${nivel}']`).forEach(x=>x.checked=false);
+  document.querySelectorAll(`#quiz-${nivel} .result`).forEach(x=>x.textContent='');
+  document.getElementById(`result-${nivel}`).textContent='';
+}
+
+buildQuiz('facil');
+buildQuiz('medio');
+buildQuiz('dificil');
+/* =============================
+   🔹 PREGUNTAS DESCRIPTIVAS
+   ============================= */
+const descQ = [
+  {q:"Explicá brevemente qué es un proyecto y cuáles son sus fases principales.", k:["inicio","planificación","ejecución","control","cierre"]},
+  {q:"¿Qué tareas incluye la gestión preliminar de una obra?", k:["anteproyecto","factibilidad","viabilidad","costos"]},
+  {q:"Mencioná qué elementos componen un anteproyecto.", k:["planos","memoria","cómputo","presupuesto","plazos"]},
+  {q:"¿Qué es el diagrama de Gantt y para qué se utiliza?", k:["cronograma","tareas","tiempo","control"]},
+  {q:"¿Qué es la matriz RACI y qué permite identificar?", k:["roles","responsabilidades","coordinación","organización"]},
+  {q:"Nombrá los documentos fundamentales para la dirección técnica de una obra.", k:["libro","planos","pliego","certificados","presupuesto"]},
+  {q:"¿Cuáles son los tipos de costos en un presupuesto?", k:["directos","indirectos","utilidad"]},
+  {q:"¿Qué actividades forman parte del control de calidad?", k:["verificación","especificaciones","materiales","procesos","normas"]},
+  {q:"Nombrá y explicá los tipos de contratos de obra.", k:["suma","ajuste","administración"]},
+  {q:"¿Qué diferencia hay entre recepción provisoria y definitiva?", k:["observaciones","garantía","plazo","revisión"]},
+  {q:"Mencioná los tipos de mantenimiento y su propósito.", k:["preventivo","correctivo","predictivo","fallas"]},
+  {q:"¿Cuáles son las responsabilidades del arquitecto durante la dirección de obra?", k:["técnica","civil","ética","profesional","administrativa"]},
+  {q:"¿Qué documentación se entrega al finalizar la obra?", k:["planos","manual","certificados","actas","garantía"]},
+  {q:"¿Qué leyes regulan la seguridad e higiene en obra?", k:["ley 19587","decreto 911/96","seguridad"]},
+  {q:"¿Por qué la ética profesional es esencial en el ejercicio de la arquitectura?", k:["honestidad","responsabilidad","independencia","conducta"]}
+];
+
+function buildDescriptivas(){
+  const d = document.getElementById('desc-questions');
+  d.innerHTML='';
+  descQ.forEach((x,i)=>{
+    d.innerHTML += `
+      <div class="desc">
+        <p><strong>${i+1}.</strong> ${x.q}</p>
+        <textarea id='desc${i}' rows='4'></textarea>
+        <p id='desc-feedback${i}' class='result'></p>
+      </div>`;
+  });
+}
+
+function checkDescriptivas(){
+  let correct=0;
+  descQ.forEach((x,i)=>{
+    const ans=document.getElementById('desc'+i).value.toLowerCase();
+    const feedback=document.getElementById('desc-feedback'+i);
+    let aciertos=0;
+    x.k.forEach(k=>{
+      if(ans.includes(k)) aciertos++;
+    });
+    const porcentaje=(aciertos/x.k.length)*100;
+    if(porcentaje>=60){
+      correct++;
+      feedback.textContent="✅ Correcto. Se encontraron las palabras clave principales.";
+      feedback.style.color="green";
+      document.getElementById('desc'+i).className='correct';
+    } else {
+      feedback.innerHTML=`❌ Incompleto. Palabras esperadas: <em>${x.k.join(', ')}</em>`;
+      feedback.style.color="red";
+      document.getElementById('desc'+i).className='incorrect';
+    }
+  });
+  document.getElementById('desc-result').textContent=`Respuestas correctas: ${correct}/${descQ.length}`;
+}
+
+buildDescriptivas();
+</script>
+</body>
+</html>
